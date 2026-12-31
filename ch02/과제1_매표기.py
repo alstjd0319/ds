@@ -5,6 +5,7 @@ while True:
         break
     print(f"숫자만 입력해 주세요")
     continue
+
 while True:
     time = input("상영 시각을 입력하세요: ")
     if  time.isdigit(): 
@@ -12,6 +13,7 @@ while True:
         break
     print(f"숫자만 입력해 주세요")
     continue
+
 guest = int(age)
 time = int(time)
 
