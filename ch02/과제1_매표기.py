@@ -1,11 +1,14 @@
 while True:
     age = input("나이를 입력하세요: ")
-    time = input("상영 시각을 입력하세요: ")
-    if age.isdigit():
-        # age = int(age)
+    if  age.isdigit():
+        age = int(age)  
         break
-    elif time.isdigit():
-        # time = int(time)
+    print(f"숫자만 입력해 주세요")
+    continue
+while True:
+    time = input("상영 시각을 입력하세요: ")
+    if  time.isdigit(): 
+        time = int(time)
         break
     print(f"숫자만 입력해 주세요")
     continue
