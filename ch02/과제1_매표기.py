@@ -54,7 +54,7 @@ print(f"상영 시각 : {time}시")
 print(f"기본 요금 : {cost:,}원")
 if 0 <= time < 10:
    discount = cost * 0.2
-   print(f"조조 할인 : {discount:,.0f}원")
+   print(f"조조 할인 : -{discount:,.0f}원")
    print("-" * 30)
    print(f"결제 금액 : {cost - discount:,.0f}원")
 else:
