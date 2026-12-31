@@ -18,7 +18,7 @@ while True:
         continue
 
     time = int(time)
-    
+
     if time > 23:
         print("옳바른 시간을 입력해 주세요")
         continue
@@ -58,6 +58,7 @@ if 0 <= time < 10:
    print("-" * 30)
    print(f"결제 금액 : {cost - discount:,.0f}원")
 else:
+    print(f"조조 할인 : 해당 없음")
     print("-" * 30)
     print(f"결제 금액 : {cost:,}원")
 
