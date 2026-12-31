@@ -1,7 +1,16 @@
-age = input("나이를 입력하세요: ")
-time = input("상영 시각을 입력하세요:")
-
+while True:
+    age = input("나이를 입력하세요: ")
+    time = input("상영 시각을 입력하세요: ")
+    if age.isdigit():
+        # age = int(age)
+        break
+    elif time.isdigit():
+        # time = int(time)
+        break
+    print(f"숫자만 입력해 주세요")
+    continue
 guest = int(age)
+time = int(time)
 
 if 0 <= guest <= 6:
     #print(f"영유아")
@@ -24,4 +33,20 @@ elif 65 <= guest <= 120:
     guest = "경로"
     cost = 6000
 
-print(f"관람객 : {guest}")
+print("=" * 40)
+print(f"{'한빛시네마 입장권' :^30}")
+print("-" * 40)
+print(f"관람객 : {guest}({age}세)")
+print(f"상영 시각 : {time}시")
+print(f"기본 요금 : {cost:,}원")
+if 0 <= time < 10:
+   discount = cost * 0.2
+   print(f"조조 할인 : {discount:,.0f}원")
+   print("-" * 40)
+   print(f"결제 금액 : {cost - discount:,.0f}원")
+else:
+    print("-" * 40)
+    print(f"결제 금액 : {cost:,}원")
+
+# print(f"결제 금액 : {cost - discount:,.0f}원")
+print("=" * 40)
