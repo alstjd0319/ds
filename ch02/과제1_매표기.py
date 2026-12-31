@@ -1,21 +1,30 @@
 while True:
     age = input("나이를 입력하세요: ").strip()
-    if  age.isdigit():
-        age = int(age)  
-        break
-    print(f"숫자만 입력해 주세요")
-    continue
+    if not age.isdigit(): 
+        print(f"숫자만 입력해 주세요")
+        continue
+
+    age = int(age) 
+
+    if age > 120:
+        print(f"올바른 나이를 입력하세요")
+        continue
+    break
 
 while True:
     time = input("상영 시각을 입력하세요: ").strip()
-    if  time.isdigit(): 
-        time = int(time)
-        break
-    print(f"숫자만 입력해 주세요")
-    continue
+    if not time.isdigit(): 
+        print(f"숫자만 입력해 주세요")
+        continue
+
+    time = int(time)
+    
+    if time > 23:
+        print("옳바른 시간을 입력해 주세요")
+        continue
+    break
 
 guest = int(age)
-time = int(time)
 
 if 0 <= guest <= 6:
     guest = "영유아"
