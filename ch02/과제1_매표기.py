@@ -20,29 +20,28 @@ while True:
     time = int(time)
 
     if time > 23:
-        print("옳바른 시간을 입력해 주세요")
+        print("올바른 시간을 입력해 주세요")
         continue
     break
 
-guest = int(age)
 
-if 0 <= guest <= 6:
+if 0 <= age <= 6:
     guest = "영유아"
     cost = 0
 
-elif 7 <= guest <= 12:
+elif 7 <= age <= 12:
     guest = "어린이"
     cost = 7000
 
-elif 13 <= guest <= 18:
+elif 13 <= age <= 18:
     guest = "청소년"
     cost = 9000
 
-elif 19 <= guest <= 64:
+elif 19 <= age <= 64:
     guest = "일반"
     cost = 12000
 
-elif 65 <= guest <= 120:    
+elif 65 <= age <= 120:    
     guest = "경로"
     cost = 6000
 
